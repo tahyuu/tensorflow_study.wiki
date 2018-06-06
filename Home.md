@@ -22,7 +22,13 @@ Use `tf.global_variables_initializer` instead.
 init = tf.global_variables_initializer() #replace with global_variables_initializer
 
 ```
+```
+4, How to install show graphs
 
+cd tensorflow_study
+tensorboard --logdir='logs/'
+
+```
 
 
 
