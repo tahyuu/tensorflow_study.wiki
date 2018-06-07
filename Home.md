@@ -63,4 +63,16 @@ chrome --no-sandbox flag
 
 ```
 
+```
+6, How to install sklearn
+
+yum install numpy.x86_64
+yum install scipy.x86_64
+yum install python-devel openldap-devel
+pip install -U python-ldap
+pip install --upgrade numpy
+pip install --upgrade scipy
+pip install sklearn
+```
+
 
