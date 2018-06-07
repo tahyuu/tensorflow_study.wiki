@@ -20,7 +20,8 @@ Instructions for updating:
 Use `tf.global_variables_initializer` instead.
 
 init = tf.global_variables_initializer() #replace with global_variables_initializer
-
+tf.merge_all_summaries()改为：summary_op = tf.summaries.merge_all()
+tf.histogram_summary() 改为:tf.summary.histogram() tf.scalar_summary()
 ```
 ```
 4, How to install show graphs
