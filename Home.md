@@ -71,7 +71,8 @@ yum install scipy.x86_64
 yum install python-devel openldap-devel
 pip install -U python-ldap
 pip install --upgrade numpy
-pip install --upgrade scipy
+download scipy 'http://rpm.pbone.net/index.php3/stat/4/idpl/44092418/dir/centos_7/com/python2-scipy-0.18.0-3.el7.x86_64.rpm.html'
+rpm -Uvh python2-scipy-0.18.0-3.el7.x86_64.rpm
 pip install sklearn
 ```
 
