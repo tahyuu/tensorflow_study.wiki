@@ -5,7 +5,7 @@ Welcome to the tensorflow_study wiki!
 1, 在python中import tensorflow 报错：illegal instruction (core dumped)
 
 pip uninstall tensorflow 
-pip3 install tensorflow==1.5
+pip install tensorflow==1.5
 ```
 ```
 2, 警告：Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
