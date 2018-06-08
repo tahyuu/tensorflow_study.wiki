@@ -33,7 +33,7 @@ tensorboard --logdir='logs/'
 ```
 5, How to install chrome in CentOS7
 
-1. 配置yum源
+配置yum源
 在目录 /etc/yum.repos.d/ 下新建文件 google-chrome.repo
 cd /ect/yum.repos.d/
 vim google-chrome.repo
