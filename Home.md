@@ -24,11 +24,10 @@ tf.merge_all_summaries()改为：summary_op = tf.summaries.merge_all()
 tf.histogram_summary() 改为:tf.summary.histogram() tf.scalar_summary()
 ```
 ```
-4, How to install show graphs
+4, How to run tensorboard
 
 cd tensorflow_study
 tensorboard --logdir='logs/'
-
 ```
 ```
 5, How to install chrome in CentOS7
